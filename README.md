@@ -27,3 +27,18 @@ Thiago Felipe da Cruz — Joinville/SC — github.com/othiagodacruz
 ## Tecnologias
 
 Aplicativo web leve: Python com FastAPI no back-end, HTML/CSS/JavaScript no front-end e SQLite no banco de dados. Avatar 2D em camadas, com evolução visual conforme o empenho da pessoa.
+
+## Cronograma de construção
+
+| Data | O que foi feito | Tempo |
+|---|---|---|
+| 12/12/2026 | Definição do produto, arquitetura, fundação do ambiente e cadastro de usuário com banco de dados funcionando | ~2h |
+
+## Versões
+
+O Respawn é versionado como produto de verdade: cada entrega que funciona vira uma versão, e as melhorias entram como atualizações.
+
+| Versão | O que entrou |
+|---|---|
+| v0.1 | Fundação: servidor no ar e primeira tela |
+| v0.2 | Cadastro de usuário com banco de dados, lista de esportes e privacidade de peso/altura |
