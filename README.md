@@ -4,12 +4,14 @@
 
 ## O que é
 
-O Respawn é um aplicativo em desenvolvimento por Thiago Felipe da Cruz, estudante de Análise e Desenvolvimento de Sistemas, como projeto de portfólio e produto.
+O Respawn é um aplicativo que transforma a rotina real da pessoa em jogo: ela define a própria meta de atividade física, cumpre na vida real e o avatar dela evolui junto. Não é competição contra os outros — é você contra você mesmo, medido pelo empenho, não pelo desempenho.
+
+Desenvolvido por Thiago Felipe da Cruz, estudante de Análise e Desenvolvimento de Sistemas, como projeto de portfólio e produto.
 
 ## Estado atual
 
 - [x] Repositórios criados e organizados
-- [ ] Definição do produto
+- [x] Definição do produto
 - [ ] Arquitetura
 - [ ] Primeira versão funcional
 - [ ] Publicação
