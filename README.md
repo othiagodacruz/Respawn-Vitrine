@@ -14,6 +14,7 @@ Desenvolvido por Thiago Felipe da Cruz, estudante de Análise e Desenvolvimento 
 - [x] Definição do produto
 - [x] Arquitetura
 - [x] Fundação (ambiente rodando)
+- [x] Cadastro de usuário com banco de dados
 - [ ] Primeira versão funcional
 - [ ] Publicação
 
