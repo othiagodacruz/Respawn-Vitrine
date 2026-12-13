@@ -30,9 +30,10 @@ Aplicativo web leve: Python com FastAPI no back-end, HTML/CSS/JavaScript no fron
 
 ## Cronograma de construção
 
-| Data | O que foi feito | Tempo |
-|---|---|---|
-| 12/12/2026 | Definição do produto, arquitetura, fundação do ambiente e cadastro de usuário com banco de dados funcionando | ~2h |
+| Data | Etapa | O que foi feito | Versão | Tempo |
+|---|---|---|---|---|
+| 12/12/2026 | Definição + Arquitetura + Fundação | Produto definido, arquitetura decidida, ambiente montado e servidor no ar | v0.1 | ~1h |
+| 12/12/2026 | Cadastro | Cadastro de usuário com banco de dados, lista de 12 esportes em mix livre e privacidade de peso/altura/IMC | v0.2 | ~1h |
 
 ## Versões
 
