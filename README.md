@@ -13,6 +13,7 @@ Desenvolvido por Thiago Felipe da Cruz, estudante de Análise e Desenvolvimento 
 - [x] Repositórios criados e organizados
 - [x] Definição do produto
 - [x] Arquitetura
+- [x] Fundação (ambiente rodando)
 - [ ] Primeira versão funcional
 - [ ] Publicação
 
