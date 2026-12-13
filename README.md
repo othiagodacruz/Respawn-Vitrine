@@ -12,7 +12,7 @@ Desenvolvido por Thiago Felipe da Cruz, estudante de Análise e Desenvolvimento 
 
 - [x] Repositórios criados e organizados
 - [x] Definição do produto
-- [ ] Arquitetura
+- [x] Arquitetura
 - [ ] Primeira versão funcional
 - [ ] Publicação
 
@@ -21,3 +21,7 @@ Esta página será atualizada a cada etapa concluída, com telas, tecnologias ut
 ## Autor
 
 Thiago Felipe da Cruz — Joinville/SC — github.com/othiagodacruz
+
+## Tecnologias
+
+Aplicativo web leve: Python com FastAPI no back-end, HTML/CSS/JavaScript no front-end e SQLite no banco de dados. Avatar 2D em camadas, com evolução visual conforme o empenho da pessoa.
