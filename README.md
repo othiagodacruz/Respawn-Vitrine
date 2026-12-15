@@ -38,12 +38,3 @@ Aplicativo web leve: Python com FastAPI no back-end, HTML/CSS/JavaScript no fron
 | 12/12/2026 | Cadastro | Cadastro de usuário com banco de dados, lista de 12 esportes em mix livre e privacidade de peso/altura/IMC | v0.2 | ~1h |
 | 14/12/2026 | Login seguro | Login antes da missão, por decisão de arquitetura: senha com bcrypt, sessão com token JWT assinado, chave secreta fora do código, rota protegida, manter-me conectado, recuperação de senha com e-mail real e cadastro no padrão | v0.3 | ~2h |
 
-## Versões
-
-O Respawn é versionado como produto de verdade: cada entrega que funciona vira uma versão, e as melhorias entram como atualizações.
-
-| Versão | O que entrou |
-|---|---|
-| v0.1 | Fundação: servidor no ar e primeira tela |
-| v0.2 | Cadastro de usuário com banco de dados, lista de esportes e privacidade de peso/altura |
-| v0.3 | Login seguro: bcrypt, token JWT, chave fora do código, rota protegida, manter-me conectado, recuperação de senha por e-mail e cadastro no padrão |
