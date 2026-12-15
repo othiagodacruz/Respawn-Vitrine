@@ -42,6 +42,5 @@ Aplicativo web leve: Python com FastAPI no back-end, HTML/CSS/JavaScript no fron
 | 12/12/2026 | Definição + Arquitetura + Fundação | Produto definido, arquitetura decidida, ambiente montado e servidor no ar | v0.1 | ~1h |
 | 12/12/2026 | Cadastro | Cadastro de usuário com banco de dados, lista de 12 esportes em mix livre e privacidade de peso/altura/IMC | v0.2 | ~1h |
 | 14/12/2026 | Login seguro | Login antes da missão, por decisão de arquitetura: senha com bcrypt, sessão com token JWT assinado, chave secreta fora do código, rota protegida, manter-me conectado, recuperação de senha com e-mail real e cadastro no padrão | v0.3 | ~2h |
-| 15/12/2026 | Meta e missão do dia | Padrão único para todo esporte: questionário de dias da semana, missão liberada no dia, horário ou livre, detalhe do treino, Google Agenda semanal, lobby e fluxo completo — celular primeiro | v0.4 | ~2h |
-| 15/12/2026 | Logo oficial | Identidade visual do aplicativo definida: humano de braços cruzados renascendo em partículas dentro do anel, fundo preto. Logo aplicada no site e nos READMEs; próximo passo: incrementar a logo nas telas existentes, ao lado da escrita Respawn | v0.4 | pausado |
+| 15/12/2026 | Meta, missão do dia e identidade visual | Padrão único para todo esporte: questionário de dias da semana, missão liberada no dia, horário ou livre, detalhe do treino, Google Agenda semanal, lobby e fluxo completo — celular primeiro. Logo oficial do aplicativo definida e aplicada no site, nos READMEs e nas telas, ao lado da escrita Respawn | v0.4 | pausado |
 
