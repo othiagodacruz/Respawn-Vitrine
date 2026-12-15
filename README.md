@@ -17,6 +17,8 @@ Desenvolvido por Thiago Felipe da Cruz, estudante de Análise e Desenvolvimento 
 - [x] Cadastro de usuário com banco de dados
 - [x] Login seguro (senha com bcrypt, sessão com token JWT, manter-me conectado e recuperação de senha por e-mail)
 - [x] Meta e missão do dia (questionário de dias, missão liberada no dia)
+- [x] Lobby e fluxo completo (cadastro, login, questionário, tela inicial)
+- [x] Google Agenda (planejamento semanal das missões)
 - [ ] Primeira versão funcional
 - [ ] Publicação
 
@@ -36,6 +38,6 @@ Aplicativo web leve: Python com FastAPI no back-end, HTML/CSS/JavaScript no fron
 |---|---|---|---|---|
 | 12/12/2026 | Definição + Arquitetura + Fundação | Produto definido, arquitetura decidida, ambiente montado e servidor no ar | v0.1 | ~1h |
 | 12/12/2026 | Cadastro | Cadastro de usuário com banco de dados, lista de 12 esportes em mix livre e privacidade de peso/altura/IMC | v0.2 | ~1h |
-| 15/12/2026 | Meta e missão do dia | Padrão único para todo esporte: questionário de dias da semana, missão liberada no dia, horário ou livre e detalhe do treino | v0.4 | ~1h |
+| 15/12/2026 | Meta e missão do dia | Padrão único para todo esporte: questionário de dias da semana, missão liberada no dia, horário ou livre, detalhe do treino, Google Agenda semanal, lobby e fluxo completo — celular primeiro | v0.4 | ~2h |
 | 14/12/2026 | Login seguro | Login antes da missão, por decisão de arquitetura: senha com bcrypt, sessão com token JWT assinado, chave secreta fora do código, rota protegida, manter-me conectado, recuperação de senha com e-mail real e cadastro no padrão | v0.3 | ~2h |
 
