@@ -22,6 +22,7 @@ Desenvolvido por Thiago Felipe da Cruz, estudante de Análise e Desenvolvimento 
 - [x] Lobby e fluxo completo (cadastro, login, questionário, tela inicial)
 - [x] Google Agenda (planejamento semanal das missões)
 - [x] Logo oficial do aplicativo
+- [x] Tema claro/escuro com 6 cores de destaque e logo que acompanha a cor escolhida
 - [ ] Primeira versão funcional
 - [ ] Publicação
 
@@ -42,5 +43,5 @@ Aplicativo web leve: Python com FastAPI no back-end, HTML/CSS/JavaScript no fron
 | 12/12/2026 | Definição + Arquitetura + Fundação | Produto definido, arquitetura decidida, ambiente montado e servidor no ar | v0.1 | ~1h |
 | 12/12/2026 | Cadastro | Cadastro de usuário com banco de dados, lista de 12 esportes em mix livre e privacidade de peso/altura/IMC | v0.2 | ~1h |
 | 14/12/2026 | Login seguro | Login antes da missão, por decisão de arquitetura: senha com bcrypt, sessão com token JWT assinado, chave secreta fora do código, rota protegida, manter-me conectado, recuperação de senha com e-mail real e cadastro no padrão | v0.3 | ~2h |
-| 15/12/2026 | Meta, missão do dia e identidade visual | Padrão único para todo esporte: questionário de dias da semana, missão liberada no dia, horário ou livre, detalhe do treino, Google Agenda semanal, lobby e fluxo completo — celular primeiro. Logo oficial do aplicativo definida e aplicada no site, nos READMEs e nas telas, ao lado da escrita Respawn | v0.4 | pausado |
+| 15/12/2026 | Meta, missão do dia e identidade visual | Padrão único para todo esporte: questionário de dias da semana, missão liberada no dia, horário ou livre, detalhe por dia, Google Agenda semanal, lobby redesenhado com experiência e dinheiro, privacidade peso/altura/IMC por lugar e fluxo completo — celular primeiro. Logo oficial definida e aplicada; tema claro/escuro com 6 cores de destaque, logo que acompanha a cor e escolha salva no aparelho e na conta. Versão testada e aprovada | v0.4 | pausado |
 
