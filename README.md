@@ -15,7 +15,7 @@ Desenvolvido por Thiago Felipe da Cruz, estudante de Análise e Desenvolvimento 
 - [x] Arquitetura
 - [x] Fundação (ambiente rodando)
 - [x] Cadastro de usuário com banco de dados
-- [x] Login seguro (senha com bcrypt, sessão com token JWT)
+- [x] Login seguro (senha com bcrypt, sessão com token JWT, manter-me conectado e recuperação de senha por e-mail)
 - [ ] Meta e missão do dia
 - [ ] Primeira versão funcional
 - [ ] Publicação
@@ -36,7 +36,7 @@ Aplicativo web leve: Python com FastAPI no back-end, HTML/CSS/JavaScript no fron
 |---|---|---|---|---|
 | 12/12/2026 | Definição + Arquitetura + Fundação | Produto definido, arquitetura decidida, ambiente montado e servidor no ar | v0.1 | ~1h |
 | 12/12/2026 | Cadastro | Cadastro de usuário com banco de dados, lista de 12 esportes em mix livre e privacidade de peso/altura/IMC | v0.2 | ~1h |
-| 14/12/2026 | Login seguro | Login antes da missão, por decisão de arquitetura: senha com bcrypt, sessão com token JWT assinado, chave secreta fora do código, rota protegida e tela de login | v0.3 | ~1h |
+| 14/12/2026 | Login seguro | Login antes da missão, por decisão de arquitetura: senha com bcrypt, sessão com token JWT assinado, chave secreta fora do código, rota protegida, manter-me conectado, recuperação de senha com e-mail real e cadastro no padrão | v0.3 | ~2h |
 
 ## Versões
 
@@ -46,4 +46,4 @@ O Respawn é versionado como produto de verdade: cada entrega que funciona vira 
 |---|---|
 | v0.1 | Fundação: servidor no ar e primeira tela |
 | v0.2 | Cadastro de usuário com banco de dados, lista de esportes e privacidade de peso/altura |
-| v0.3 | Login seguro: bcrypt, token JWT, chave fora do código, rota protegida e tela de login |
+| v0.3 | Login seguro: bcrypt, token JWT, chave fora do código, rota protegida, manter-me conectado, recuperação de senha por e-mail e cadastro no padrão |
