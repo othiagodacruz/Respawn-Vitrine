@@ -10,6 +10,10 @@ O Respawn é um aplicativo que transforma a rotina real da pessoa em jogo: ela d
 
 Desenvolvido por Thiago Felipe da Cruz, estudante de Análise e Desenvolvimento de Sistemas, como projeto de portfólio e produto.
 
+## Trailer 1 — pré-lançamento
+
+Teaser de 30 segundos com tudo que foi construído até a v0.45, em formato de reel pra assistir no celular: [respawn-trailer-1.mp4](respawn-trailer-1.mp4)
+
 ## Estado atual
 
 **Versão atual: v0.45** · **Tempo total de desenvolvimento até agora: ~8h** (tempo trabalhado, sem contar pausas e noites)
